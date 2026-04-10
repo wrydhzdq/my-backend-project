@@ -1,0 +1,22 @@
+{
+  "groups": [
+    {
+      "name": "jwt",
+      "type": "com.smartcanteen.user.config.JwtConfig",
+      "sourceType": "com.smartcanteen.user.config.JwtConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "jwt.expiration",
+      "type": "java.lang.Long",
+      "sourceType": "com.smartcanteen.user.config.JwtConfig"
+    },
+    {
+      "name": "jwt.secret",
+      "type": "java.lang.String",
+      "sourceType": "com.smartcanteen.user.config.JwtConfig"
+    }
+  ],
+  "hints": []
+}

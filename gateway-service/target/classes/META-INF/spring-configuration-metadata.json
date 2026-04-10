@@ -1,0 +1,29 @@
+{
+  "groups": [
+    {
+      "name": "auth",
+      "type": "com.smartcanteen.gateway.config.AuthWhitelistConfig",
+      "sourceType": "com.smartcanteen.gateway.config.AuthWhitelistConfig"
+    },
+    {
+      "name": "jwt",
+      "type": "com.smartcanteen.gateway.config.JwtConfig",
+      "sourceType": "com.smartcanteen.gateway.config.JwtConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "auth.whitelist",
+      "type": "java.util.List<java.lang.String>",
+      "description": "白名单路径列表",
+      "sourceType": "com.smartcanteen.gateway.config.AuthWhitelistConfig"
+    },
+    {
+      "name": "jwt.secret",
+      "type": "java.lang.String",
+      "description": "密钥",
+      "sourceType": "com.smartcanteen.gateway.config.JwtConfig"
+    }
+  ],
+  "hints": []
+}
